@@ -1,0 +1,317 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    ;
+    box-sizing: border-box;
+}
+
+/* variaveis*/
+
+:root {
+    --cor-main: #006400;
+    --padding-btn: 10px 20px;
+    --padding-top: 3rem;
+    --transition: all 0.25s ease;
+
+}
+
+/* hero-main*/
+
+
+#hero-main__nav {
+    padding: 20px;
+    background: #fff;
+    box-shadow: 2px 5px 10px #24232320;
+
+    .navbar-brand {
+        color: var(--cor-main);
+        font-weight: bold;
+    }
+
+
+    .link-btn {
+        margin-left: 5rem;
+        background: var(--cor-main);
+        padding: var(--padding-btn);
+        border-radius: 10px;
+        color: #fff;
+
+
+    }
+}
+
+#hero-main__nav ul li a:not(.link-btn) {
+    margin-left: 1rem;
+    transition: var(--transition);
+    color: #000;
+
+
+    &:hover {
+        color: #17b417;
+        transform: scale(1.1);
+
+    }
+
+    &:focus {
+        border-bottom: 2px solid var(--cor-main);
+    }
+
+
+
+}
+
+/*hero-banner */
+
+.hero-banner__container {
+    background: url(../imagens/fundoPrincipal.png) no-repeat;
+    background-size: cover;
+    padding-bottom: 2rem;
+}
+
+#hero-banner {
+    padding-top: var(--padding-top);
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.hero-banner__text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-shadow: 2px 3px 2px #ddd;
+    width: 50%;
+}
+
+.title {
+    font-weight: bolder;
+    color: var(--cor-main);
+}
+
+#verProdutos {
+    width: 200px;
+    padding: var(--padding-btn);
+    border-radius: 10px;
+    border: none;
+    background: var(--cor-main);
+    color: #fff;
+    box-shadow: 2px 2px 5px #ddd;
+    transition: var(--transition);
+
+    &:hover {
+        background: #1f9d1f;
+        transform: scale(1.1);
+    }
+
+}
+
+#verProdutos a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/*produtosDestaque */
+
+#produtosDestaque {
+    padding-top: var(--padding-top);
+}
+
+.produtosDestaque__text {
+    text-align: center;
+
+    p {
+        color: var(--cor-main);
+        font-weight: bolder;
+        font-size: 1.3rem;
+    }
+}
+
+.produtosDestaque__subtitle {
+    font-weight: bolder;
+}
+
+.produtosDestaque__content {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 3rem;
+    gap: 10px;
+    flex-wrap: wrap;
+
+
+}
+
+.produtosDestaque__item {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: var(--transition);
+    cursor: pointer;
+
+    &:hover {
+
+        transform: scale(1.1);
+    }
+
+}
+
+/*dicasCuidados */
+
+.dicasCuidados__container {
+    margin-top: 3rem;
+    padding: 10px;
+    background: #F0FFF0;
+}
+
+#dicasCuidados {
+    padding-top: var(--padding-top);
+    text-align: center;
+}
+
+.dicasCuidados__text p {
+    color: var(--cor-main);
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.dicasCuidados__subtitle {
+    font-weight: bolder;
+}
+
+.dicasCuidados__content {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 2rem;
+    gap: 20px;
+}
+
+.dicasCuidados__item {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.dicasCuidados-item__subtitle {
+    font-weight: bold;
+}
+
+/* monte seu jardim*/
+
+.boxMonteSeuJardim {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 2rem;
+    background: url(../imagens/fundoFolhas.png) no-repeat;
+    background-size: cover;
+    padding: 20px;
+    color: #fff;
+    padding-bottom: 30px;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow: 2px 5px 10px #ddd;
+    margin-bottom: 3rem;
+}
+
+.monteSeuJardim__subtitle {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+#MonteSeuJardim {
+    padding: var(--padding-btn);
+    border-radius: 10px;
+    border: none;
+    transition: var(--transition);
+    background: #fff;
+
+    &:hover {
+        background: #17b4173e;
+        color: #fff;
+        outline: 1px solid #fff;
+        ;
+    }
+}
+
+.fa-cart-plus {
+    color: var(--cor-main);
+}
+
+/*--------------------------------------------------- */
+
+/* footer-main*/
+
+
+
+.footer-main {
+    padding-top: var(--padding-top);
+}
+
+.footer-main-icon__subtitle {
+    font-size: 1.4rem;
+    color: var(--cor-main);
+    font-weight: bolder;
+}
+
+.footer-main-nav__subtitle {
+    font-weight: bold;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    div {
+        width: 300px;
+    }
+}
+
+
+.footer-main__nav-item ul,
+.footer-links ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+
+    a {
+        text-decoration: none;
+        margin-bottom: 5px;
+        color: #000;
+        transition: var(--transition);
+
+        &:hover {
+            color: var(--cor-main);
+        }
+    }
+}
+
+.footer-links ul {
+    display: flex;
+    gap: 20px;
+}
+
+.direitos-text {
+    text-align: center;
+    margin-top: 3rem;
+    font-size: 1.3rem;
+    background: var(--cor-main);
+    padding: 20px;
+    padding-bottom: 40px;
+    height: 100%;
+    color: #fff;
+    ;
+
+    p {
+        text-shadow: 2px 5px 2px #00000033;
+    }
+}
+
+/*classes javascript*/
+.size-text {
+    font-size: 1.3rem;
+
+}

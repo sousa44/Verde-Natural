@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verde Natural</title>
+
+    <link rel="shortcut icon" href="assets/imagens/folha.png" type="image/x-icon">
+
+    <!--style css-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--media queries-->
+    <link rel="stylesheet" href="assets/css/mediaQueries.css">
+
+    <!--normalize css-->
+    <link rel="stylesheet" href="assets/css/normalize.css">
+
+    <!--bootsrp 5-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!--font awesome 5-->
+    <link rel="stylesheet" href="assets/fontes/fontawesome-free-7.2.0-web/fontawesome-free-7.2.0-web/css/all.min.css">
+
+    <!--fontes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="hero-main"> <!--hero-main-->
+
+        <nav class="navbar navbar-expand-lg" id="hero-main__nav"> <!--hero-main__nav-->
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <i class="fa-solid fa-leaf"></i>
+                    Verde Natural
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav m-auto">
+                        <li class="nav-item">
+                            <a class="nav-link">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#produtosDestaque">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#dicasCuidados">Dicas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#jardim">Sobre</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#footer">Contato</a>
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link link-btn" href="#">
+
+
+                                Carrinho <i class="fa-solid fa-cart-plus text-light"></i> (<span
+                                    class="numCarrinho"></span>)
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav><!--hero-main__nav-->
+
+        <div class="hero-banner__container"> <!--hero-banner__container-->
+
+            <div id="hero-banner" class="container"> <!--hero-banner-->
+
+                <div class="hero-banner__text">
+
+                    <h1 class="title">
+                        Plantas que transformam seu ambiente
+                    </h1>
+
+                    <p>
+                        Aqui você encontra as melhores plantas,
+                        dicas de cuidados e tudo para deixar
+                        seu espaço mais verde e leve.
+                    </p>
+
+                    <button id="verProdutos">
+                      <a href="#produtosDestaque">Ver Produtos</a>  
+                        <i class="fa-solid fa-leaf"></i>
+                    </button>
+
+                </div>
+
+                <div class="hero-banner__img">
+
+                    <img src="assets/imagens/imagenPrincipal-removebg-preview.png" alt="" class="img-fluid">
+                </div>
+
+            </div><!--hero-banner-->
+
+        </div><!--hero-banner__container-->
+
+    </header><!--hero-main-->
+
+
+    <main class="main"> <!--main-->
+
+        <div class="produtosDestaque__container">
+
+
+
+            <section id="produtosDestaque" class="container">
+
+                <div class="produtosDestaque__text">
+                    <p class="produtosDestaque-text__green">
+                        Nossos Produtos
+                    </p>
+
+                    <h2 class="produtosDestaque__subtitle">
+                        Produtos em destaque
+                    </h2>
+
+
+                </div>
+
+
+                <div class="produtosDestaque__content"> <!--produtosDestaque__content-->
+
+
+                </div><!--produtosDestaque__content-->
+
+
+            </section>
+
+        </div>
+
+
+        <div class="dicasCuidados__container"> <!--dicasCuidados__container-->
+
+            <section id="dicasCuidados" class="container"> <!--dicasCuidados-->
+
+                <div class="dicasCuidados__text">
+                    <p>Dicas de cuidados</p>
+
+                    <h3 class="dicasCuidados__subtitle">
+                        Como cuidar das suas plantas
+                    </h3>
+                </div>
+
+                <div class="dicasCuidados__content"> <!--dicasCuidados__content-->
+
+                    <article class="dicasCuidados__item">
+                        <h4 class="dicasCuidados-item__subtitle">
+                            Regue com equilibrio
+                        </h4>
+
+                        <p>
+                            Cada planta tem uma necessidade diferente. Evite excesso de água.
+                        </p>
+                    </article>
+
+
+                    <article class="dicasCuidados__item">
+                        <h4 class="dicasCuidados-item__subtitle">
+                            Luz é essencial
+                        </h4>
+
+                        <p>
+                            Deixe sua planta em locais com luminosidade
+                            adequada para cada espécie.
+                        </p>
+                    </article>
+
+
+                    <article class="dicasCuidados__item">
+                        <h4 class="dicasCuidados-item__subtitle">
+                            Adubação faz bem
+                        </h4>
+
+                        <p>
+                            Utilize adubos orgânicos regularmente para estimular o crescimento.
+                        </p>
+                    </article>
+
+                </div><!--dicasCuidados__content-->
+
+
+                <div class="boxMonteSeuJardim" id="jardim">
+                    <div class="monteSeuJardim__text">
+                        <h5 class="monteSeuJardim__subtitle">
+                            Monte seu jardim hoje mesmo!
+                        </h5>
+
+                        <p>
+                            Escolha suas plantas favoritas e receba com carinho na sua casa.
+                        </p>
+
+                    </div>
+
+                    <div class="monteSeuJardim__button">
+
+                        <button id="MonteSeuJardim">
+                            <i class="fa-solid fa-cart-plus"></i> Monte seu Jardim
+                        </button>
+
+                    </div>
+                </div>
+
+            </section><!--dicasCuidados-->
+
+        </div><!--dicasCuidados__container-->
+
+    </main><!--main-->
+
+
+    <div class="footer-container" id="footer"> <!--footer-container-->
+
+        <footer class="footer-main container"> <!--footer-main-->
+
+
+            <div class="footer-main__icon "> <!--footer-main__icon-->
+
+                <h6 class="footer-main-icon__subtitle">
+
+                    <i class="fa-solid fa-leaf"></i> Verde Natural
+
+                </h6>
+
+                <p>
+                    Mais verde,mais vida.
+                    Trazemos natureza para mais perto de você.
+                </p>
+
+
+            </div><!--footer-main__icon-->
+
+            <div class="footer-main__nav">
+
+                <h6 class="footer-main-nav__subtitle">
+                    Links rápidos
+                </h6>
+
+                <nav class="footer-main__nav-item">
+                    <ul>
+                        <li><a href="#hero-banne">Inicio</a></li>
+                        <li><a href="#produtosDestaque">Produtos</a></li>
+                        <li><a href="#dicasCuidados">Dicas de cuidados</a></li>
+                        <li><a href="#jardim">Sobre nós</a></li>
+                        <li><a href="#footer">Contato</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+
+            <div class="footer-main__nav">
+
+                <h6 class="footer-main-nav__subtitle">
+                    Ajuda
+                </h6>
+
+                <nav class="footer-main__nav-item">
+                    <ul>
+                        <li><a href="#">Perguntas frequentes</a></li>
+                        <li><a href="#">Politica de entrega</a></li>
+                        <li><a href="#">Troca e devoluções</a></li>
+                        <li><a href="#">Fale conosco</a></li>
+
+                    </ul>
+                </nav>
+
+
+            </div>
+
+
+
+            <div class="footer-main__nav">
+
+                <h6 class="footer-main-nav__subtitle">
+                    Siga-nos
+                </h6>
+
+
+                <nav class="footer-links">
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
+                    </ul>
+                </nav>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+        </footer><!--footer-main-->
+
+
+        <div class="direitos-text">
+            <p>
+                &copy; 2026 Verde Natural. Todos os direitos reservados.
+            </p>
+        </div>
+
+    </div><!--footer-container-->
+
+    <!--scripts-->
+
+    <script src="assets/js/index.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
