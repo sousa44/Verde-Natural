@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+.fa-bars{
+    color: var(--cor-main);
+}
+
 /* variaveis*/
 
 :root {
